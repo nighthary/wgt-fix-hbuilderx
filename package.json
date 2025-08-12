@@ -1,0 +1,46 @@
+{
+	"id": "wgt-entry-timestamp",
+	"name": "wgt-entry-timestamp",
+	"description": "wgt入口html引用的资源文件自动添加时间戳",
+	"displayName": "wgt入口html引用的资源文件自动添加时间戳",
+	"version": "0.0.1",
+	"publisher": "ve",
+	"engines": {
+		"HBuilderX": "^3.1.5"
+	},
+	"categories": [
+		"Other"
+	],
+	"main": "./extension",
+	"contributes": {
+		"commands": [
+			{
+				"command": "extension.buildWgt",
+				"title": "处理WGT"
+			}
+		],
+		"menus": {
+			"menubar/publish": [
+				{
+					"title": "",
+					"command": ""
+				},
+				{
+					"command": "extension.buildWgt",
+					"group": "0_foot",
+					"when": "editorTextFocus"
+				}
+			]
+		}
+	},
+	"extensionDependencies": [
+		"plugin-manager"
+	],
+	"devDependencies": {
+		"archiver": "^5.3.1",
+		"unzipper": "^0.10.14",
+		"adm-zip": "^0.5.10",
+		"fs-extra": "^11.1.1",
+		"chalk": "^4.1.2"
+	}
+}
